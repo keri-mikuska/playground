@@ -20,7 +20,7 @@ These include, but are not limited to:
 ## Approved Alternatives
 
 - Bananas, yogurt, pudding, and soup
-- Soft cookies (crunch must be inaudible from 1 meter away)
+- Soft cookies (crunch must be inaudible from 20 feet away)
 - Anything that can be eaten through a straw
 
 ## Enforcement
